@@ -1,0 +1,6 @@
+{
+  "name": "Chelsea Foods — Match Rewards",
+  "description": "Спортивный бар и мангал Chelsea Foods: прогнозы на матчи, розыгрыш призов, меню, отслеживание заказа и KDS-экран кухни.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
